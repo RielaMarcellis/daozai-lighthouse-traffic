@@ -1,0 +1,45 @@
+{
+  "id": "yuki.lighthouse-traffic",
+  "name": "灯塔流量监控",
+  "titleAccent": "监控",
+  "author": "yuki",
+  "version": "1.0.0",
+  "api": 1,
+  "runtime": "js",
+  "entry": "main.js",
+  "cover": "cover.png",
+  "owner": "status",
+  "capabilities": [
+    "status.page",
+    "status.canvas",
+    "island.pinned",
+    "timer",
+    "action",
+    "storage"
+  ],
+  "dataVersion": 1,
+  "permissions": {
+    "source.read": "loopback"
+  },
+  "settings": [],
+  "refreshSeconds": 60,
+  "statusLayout": {
+    "components": [
+      {
+        "type": "canvas"
+      },
+      {
+        "type": "alert"
+      },
+      {
+        "type": "actions"
+      }
+    ],
+    "style": {
+      "density": "compact",
+      "surface": "card",
+      "emphasis": "normal",
+      "icon": "cloud"
+    }
+  }
+}
